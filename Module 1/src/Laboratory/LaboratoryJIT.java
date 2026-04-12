@@ -11,4 +11,13 @@ public class LaboratoryJIT {
         }
         System.out.println(con);
     }
+
+    public static void toAdd(){
+        int num=0;
+        int con=0;
+        while (con>100){
+            num+=1;
+            ++con;
+        }
+    }
 }
